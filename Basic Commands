@@ -23,13 +23,20 @@ read.delim("file")
 file <- read.csv("file")
 
 ## Exploring the data
-###Viewing the structure, variable types, and a preview of the data
+### View the structure, variable types, and a preview of the data
 str(file)
-### Viewing column names in a data frame
+### View column names in a data frame
 names(file)
-### Viewing the number of rows and columns in a data frame
+### View the number of rows and columns in a data frame
 dim(file)
 
+## Summarizing the data
+### View the minimum, maximum, median, mean, and quartiles
+summary(file)
+### View the mean of a column in the data frame
+mean(file$column)
+### View the standard deviation of a coulmn in the data frame
+sd(file$column)
 
 ##for sorting data use function sort
 sort(filecolumn)
