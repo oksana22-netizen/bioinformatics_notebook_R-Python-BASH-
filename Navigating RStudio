@@ -1,0 +1,25 @@
+# Source Pane (Upper left)
+## Where you write, edit, and save .R scripts, Quarto/R Markdown documents, and data files.
+## Tip 1: Run code without copy-pasting. Highlight lines (or just place your cursor on a single line) and press Ctrl + Enter (Cmd + Return on Mac) to send them straight to the Console
+## Tip 2: Use code sections for long scripts. Press Ctrl + Shift + R (Cmd + Shift + R) to insert a collapsible section header (e.g., # Load Data ----). Click the outline icon in the top-right of the pane to jump between sections.
+
+# Console Pane (bottom left)
+## Where R code actually runs and prints results. You can type quick commands directly at the > prompt or watch output from your scripts.
+## Tip 1: Run quick commands like head(df), str(df), or names(df) here to inspect data without cluttering your saved script.
+## Tip 2: Cycle through past commands by Ctrl or Cmd + Up to review recent commands
+## Tip 3: Click on the "Stop" icon if a loop freezes or command takes too long
+## Tip 4: Use Ctrl + L to clear console without deleting variables
+
+# Environment Pane (upper right)
+## Tracks active objects/variables in memory (Environment), past commands (History), data Connections, Build, VCS, and Tutorial tabs.
+## Tip 1: Click data frames to inspect them
+## Tip 2: Reset environment by clicking the broom icon
+## Tip 3: Rescue commands from history by opening the "History" tab, then "To Source
+
+
+# Output Pane (lower right)
+## Houses tabs for Files (project/directory browser), Plots (generated graphs), Packages (install/load add-ons), Help (documentation), Viewer, and Presentation.
+## Tip 1: In the Files tab, navigate to your project folder, click the More gear icon, and select Set As Working Directory (instead of typing long setwd() paths).
+## Tip 2: In the Plots tab, use the Zoom button to inspect crowded graphs in a larger window, and use the back/forward arrows to flip through older plots from the same session.
+## Tip 3: Type ?function_name (like ?ggplot) in the Console to jump straight to that function's examples and arguments in the Help tab.
+

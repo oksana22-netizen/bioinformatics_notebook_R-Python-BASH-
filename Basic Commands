@@ -1,0 +1,34 @@
+#Computing Commands
+##+, -, * (for multiplication) and / (for division) symbols
+## You can also work with variables by assigning them such as 
+x <- 40
+
+#Working with packages
+## Installing Packages
+install.packages("packagename")
+
+## Using package in a project
+library(packagename)
+
+#Working with data
+## See current directory
+getwd()
+## Importing data
+file.choose() #then
+read.datatype # such as
+read.csv("file")
+read.table("file")
+read.delim("file")
+###then assign an object name for the file
+file <- read.csv("file")
+
+##for sorting data use function sort
+sort(filecolumn)
+sort(fileolumn,decreasing = TRUE)
+
+#Using R Simple Plots (no package downloading required)
+##box plot (boxplot), histogram (hist), bar plot (barplot)
+plotfunction(file$column)
+##You can add labels for your plot by
+xlab="xaxisname",
+ylab="yaxisname")
