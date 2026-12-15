@@ -69,3 +69,8 @@ ctrl + c
 # to create/see bash script 
 #!/bin/bash
 
+# to display previous commands
+history
+
+# to clear the terminal
+clear
