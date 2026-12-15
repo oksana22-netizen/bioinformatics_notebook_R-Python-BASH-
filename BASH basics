@@ -19,6 +19,9 @@ mkdir
 #create file 
 touch notes.txt
 
+#create folder
+mkdir new_folder
+
 #duplicate a file or a folder 
 cp file.txt 
 cp -r dir1 dir2
