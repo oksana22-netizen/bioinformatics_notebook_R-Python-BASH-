@@ -15,6 +15,25 @@ The latest RStudio may not support older versions of Windows or macOS. Update yo
 Version mismatch:
 An old R version with a new RStudio (or the reverse) can cause warnings or crashes.
 
+# Troubleshooting Tips
+
+## Object Not Found 
+
+Error: object 'x' not found
+
+This usually means the object has not yet been created or the code used to create it has not yet been run.
+
+## Package Not Found
+
+Error in library(package_name)
+
+Make sure the package has been installed first using: install.packages("package_name")
+
+## Check Working Directory
+
+getwd()
+
+A lot of the time file import errors arise from the program looking in the wrong folder.
 
 
 
