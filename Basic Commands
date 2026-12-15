@@ -22,6 +22,15 @@ read.delim("file")
 ###then assign an object name for the file
 file <- read.csv("file")
 
+## Exploring the data
+###Viewing the structure, variable types, and a preview of the data
+str(file)
+### Viewing column names in a data frame
+names(file)
+### Viewing the number of rows and columns in a data frame
+dim(file)
+
+
 ##for sorting data use function sort
 sort(filecolumn)
 sort(fileolumn,decreasing = TRUE)
