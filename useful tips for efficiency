@@ -41,3 +41,30 @@ sort fruits.txt | uniq #example
 apple
 banana
 cherry
+
+#You can use conditional logic (if/else) to handle decisions and errors
+For example, when working with numbers
+
+#!/bin/bash
+
+count=12
+
+if (( count > 10 )); then
+    echo "The number is greater than 10."
+else
+    echo "The number is 10 or less."
+fi
+
+
+#Use the text editor nano to create scripts/loops to parse data. Saved as .sh files
+
+nano filename.txt
+Save (Write Out)	Ctrl + O	Press Enter afterward to confirm the filename.
+Exit	Ctrl + X	Prompts you to press Y (Yes) or N (No) if you have unsaved changes.
+Search text	Ctrl + W	Type your search term and press Enter. Press Alt + W to find the next match.
+Cut a line	Ctrl + K	Cuts the entire line where the cursor is sitting.
+Paste a line	Ctrl + U	Pastes the most recently cut line(s) at the cursor.
+Undo / Redo	Alt + U / Alt + E	Reverts or reapplies your last edit.
+Show line numbers	Alt + # (or Esc, then #)	Toggles line numbers on the left margin.
+
+

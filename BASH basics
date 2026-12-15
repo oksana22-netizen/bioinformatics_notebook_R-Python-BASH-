@@ -44,6 +44,9 @@ less
 head/tail 
 tail -n 20 app.log #last 20 files 
 
+#Count how many lines are in a file (Word Count)
+wc -l file.txt
+
 #find specific patterns in a text file 
 grep 
 
