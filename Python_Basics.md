@@ -164,7 +164,7 @@ Functions can also accept parameters:
     greet("Student's name")
 ```
 
- Making graphs/ figures in python
+# Making graphs/ figures in python
 
 Install matplotlib 
 import matplotlib.pyplot as plt
@@ -184,11 +184,14 @@ plt.ylabel("Y-Axis Label")
 4. Display the graph
 plt.show()
 
-#Other types of charts 
+Other types of charts 
 
 Bar chart. Use plt.bar(x, y) to compare categories.
+
 Scatter plot. Use plt.scatter(x, y) to show individual data points without connecting lines.
+
 Pie chart. Use plt.pie(y, labels=x) to show proportions.
+
 Histogram. Use plt.hist(data) to show frequency distributions.
 
 
