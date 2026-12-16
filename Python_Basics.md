@@ -194,6 +194,14 @@ Pie chart. Use plt.pie(y, labels=x) to show proportions.
 
 Histogram. Use plt.hist(data) to show frequency distributions.
 
+## Working with data in python 
+pd.read_csv() / pd.read_excel(): load experimental data.
+df.groupby().agg(): summarize by condition, treatment, or species.
+df.merge(): join tables, such as expression data with gene annotations.
+df.pivot_table(): reshape data into sample-by-gene matrices.
+df.describe(), df.isna().sum(): quick QC and missing-data checks.
+np.mean(), np.std(), np.log2(): basic stats and fold-change calculations.
+
 
 
 
