@@ -165,29 +165,30 @@ Functions can also accept parameters:
 ```
 
 # Making graphs/ figures in python 
-#Install matplotlib 
-
+Install matplotlib 
 import matplotlib.pyplot as plt
-# 1. Define your data
+
+1. Define your data
 x = [1, 2, 3, 4, 5]
 y = [2, 4, 6, 8, 10]
 
-#2. Create the plot
-
+2. Create the plot
 plt.plot(x, y, color='blue', marker='o', linestyle='-')
-#3. Add labels and a title
+
+3. Add labels and a title
 plt.title("Simple Line Graph")
 plt.xlabel("X-Axis Label")
 plt.ylabel("Y-Axis Label")
 
-#4. Display the graph
+4. Display the graph
 plt.show()
+
 #Other types of charts 
 
-#Bar chart. Use plt.bar(x, y) to compare categories.
-#Scatter plot. Use plt.scatter(x, y) to show individual data points without connecting lines.
-#Pie chart. Use plt.pie(y, labels=x) to show proportions.
-#Histogram. Use plt.hist(data) to show frequency distributions.
+Bar chart. Use plt.bar(x, y) to compare categories.
+Scatter plot. Use plt.scatter(x, y) to show individual data points without connecting lines.
+Pie chart. Use plt.pie(y, labels=x) to show proportions.
+Histogram. Use plt.hist(data) to show frequency distributions.
 
 
 
