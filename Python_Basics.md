@@ -206,6 +206,63 @@ Functions can also accept parameters:
     greet("Student's name")
 ```
 
+# Making graphs/ figures in python
+
+Install matplotlib 
+import matplotlib.pyplot as plt
+
+1. Define your data
+```
+x = [1, 2, 3, 4, 5]
+y = [2, 4, 6, 8, 10]
+```
+
+3. Create the plot
+```
+plt.plot(x, y, color='blue', marker='o', linestyle='-')
+
+```
+
+4. Add labels and a title
+```
+plt.title("Simple Line Graph")
+plt.xlabel("X-Axis Label")
+plt.ylabel("Y-Axis Label")
+```
+
+6. Display the graph
+```
+plt.show()
+```
+
+Other types of charts 
+
+```Bar chart. Use plt.bar(x, y) to compare categories.
+
+Scatter plot. Use plt.scatter(x, y) to show individual data points without connecting lines.
+
+Pie chart. Use plt.pie(y, labels=x) to show proportions.
+
+Histogram. Use plt.hist(data) to show frequency distributions.
+```
+
+## Working with data in python 
+```
+pd.read_csv() / pd.read_excel() load experimental data.
+
+df.groupby().agg(): summarize by condition, treatment, or species.
+
+df.merge(): join tables, such as expression data with gene annotations.
+
+df.pivot_table(): reshape data into sample-by-gene matrices.
+
+df.describe(), df.isna().sum(): quick QC and missing-data checks.
+
+np.mean(), np.std(), np.log2(): basic stats and fold-change calculations.
+```
+
+
+
 ------------------------------------------------------------------------
 ## Installing and Importing Libraries (Bioingormatics)
 
