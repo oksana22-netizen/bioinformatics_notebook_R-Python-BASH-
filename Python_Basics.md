@@ -164,7 +164,8 @@ Functions can also accept parameters:
     greet("Student's name")
 ```
 
-# Making graphs/ figures in python 
+ Making graphs/ figures in python
+
 Install matplotlib 
 import matplotlib.pyplot as plt
 
