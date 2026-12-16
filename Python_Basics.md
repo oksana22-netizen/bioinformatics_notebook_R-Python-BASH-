@@ -63,6 +63,48 @@ Programs such as Python can accept input from users.
 ```
 
 ------------------------------------------------------------------------
+## Syntax
+
+Python uses a relatively simple syntax, making it easier to read and understand than many other programming languages.
+
+However, Python has several important rules.
+
+Case Sensitivity
+Python is case-sensitive, meaning uppercase and lowercase letters are treated differently.
+
+sample = "DNA"
+Sample = "RNA"
+
+print(sample)
+print(Sample)
+Output:
+
+DNA
+RNA
+Although the variable names look similar, Python recognizes them as two separate variables.
+
+Comments
+Comments allow programmers to explain their code without affecting how the program runs.
+
+In Python, comments begin with #.
+
+# This is a comment
+print("Hello World")
+Comments are particularly useful in bioinformatics because they help document analytical steps and make scripts easier to understand and reproduce.
+
+Indentation
+Unlike some programming languages, Python uses indentation to organize blocks of code.
+
+For example:
+
+sequence = "ATGC"
+
+if len(sequence) == 4:
+    print("Sequence contains 4 nucleotides")
+The indentation tells Python that the print() statement belongs to the if statement.
+
+Incorrect indentation can produce an IndentationError.
+------------------------------------------------------------------------
 
 ## Lists
 
@@ -221,4 +263,30 @@ np.mean(), np.std(), np.log2(): basic stats and fold-change calculations.
 
 
 
+------------------------------------------------------------------------
+## Installing and Importing Libraries (Bioingormatics)
+
+Installing and Importing Libraries
+Python libraries contain additional tools and functions that expand what Python can do.
+
+Installing Libraries
+Many libraries can be installed using pip.
+
+For example, in a terminal:
+
+python -m pip install biopython
+Importing Libraries
+After installing a library, you can import it into your Python script.
+
+For example:
+
+from Bio.Seq import Seq
+
+dna = Seq("ATGCGTAC")
+
+print(dna.reverse_complement())
+Output:
+
+GTACGCAT
+Here, Biopython calculates the reverse complement of a DNA sequence.
 ------------------------------------------------------------------------

@@ -65,6 +65,11 @@ Keeping files organized is especially useful and important when working on large
 
 Programming is often a cyclic process of testing and revising.
 
+Testing: Running code to determine whether it performs the intended task.
+Debugging: Identifying and correcting errors in the code.
+Revising: Making adjustments to improve the code's functionality.
+Validation: Checking that the results are accurate and meet expectations.
+
 ------------------------------------------------------------------------
 
 ## Tips for Beginners
